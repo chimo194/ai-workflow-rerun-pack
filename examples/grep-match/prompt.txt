@@ -1,0 +1,5 @@
+# Recorded real CLI test case
+
+Origin: this seat's own `project/grep-exit/test_grep_exit.py`, test `GrepExitTest.test_match`.
+
+The command, input, response and exit status were observed by running the command on 2026-12-27. This is not an AI workflow or a user report; it is a real local workflow used to check whether the pack can carry non-synthetic evidence.

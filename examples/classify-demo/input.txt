@@ -1,0 +1,1 @@
+# Synthetic, non-sensitive example. Recorded output is illustrative, not model-generated.

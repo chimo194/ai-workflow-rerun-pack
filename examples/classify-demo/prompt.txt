@@ -1,0 +1,1 @@
+Classify the short text as exactly one of: positive, neutral, negative. Return only the label.

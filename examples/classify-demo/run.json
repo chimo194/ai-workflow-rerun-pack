@@ -1,0 +1,10 @@
+{
+  "format": "ai-workflow-rerun-pack/v1",
+  "run_id": "synthetic-demo-001",
+  "files": {
+    "workflow.json": "895cff20036ae48dc34dd01427471c13b361b57d5ac4f938ef0a3c434cc24900",
+    "prompt.txt": "11eea09b97cf3c7cb689cfd7c830a64ba5b39be67fc2436a9c7a9a77e71bfeb1",
+    "input.txt": "a17357630614f6bb94f5dbb25dc21a670ce9516a4b2e7f228265c7d5eea2ff5f",
+    "response.txt": "1a3376a1e42e75f0d137b6a8baa4b46fad019cb3d13a6dccdd4d944903bd0791"
+  }
+}

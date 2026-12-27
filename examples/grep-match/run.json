@@ -1,0 +1,10 @@
+{
+  "format": "ai-workflow-rerun-pack/v1",
+  "run_id": "real-local-grep-match-20261227",
+  "files": {
+    "input.txt": "79b2824c749d3930a9edd58d891ff68e3d9e14cdc2ad062a53020bf06eafe088",
+    "prompt.txt": "9974e67f3fbd58e015e98f22f9d83c73ed2342d99c9b3af8c494002a89e6594d",
+    "response.txt": "d29210777777dac0b3d12f6a656a073c9ba717cf6932dbc01b0cc6dc1e7779b8",
+    "workflow.json": "a5e79e88f398535f07cc227345e6721d292c4bf5734c2c1327a920d6146bd7d4"
+  }
+}

@@ -1,0 +1,1 @@
+{"task":"GNU grep exact-match CLI regression test","source":"Observed by 尺墨 on 2026-12-27 in project/grep-exit/test_grep_exit.py::GrepExitTest.test_match","execution":"printf 'needle\\nhay\\n' | grep -Fx -- 'needle'","exit_status":0,"notes":"Real command and fixture from this seat's CLI regression project. No AI model or external service was called."}

@@ -1,0 +1,7 @@
+{
+  "task": "single-label text classification",
+  "model_provider": "not recorded",
+  "model": "not recorded",
+  "parameters": "not recorded; see original run logs before treating as comparable",
+  "notes": "Synthetic demonstration only. This pack replays a stored response and does not execute an AI model."
+}
